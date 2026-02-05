@@ -1,0 +1,25 @@
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 10% 90%;
+  width: 100%;
+  min-height: 90vh;
+}
+.dashboard-left-wrap { border-right: 1px solid var(--border); padding: 12px; height: 100%; overflow: auto; }
+.dashboard-right-wrap { padding: 12px; height: 100%; overflow: auto; }
+.dashboard-header { position: sticky; top: 0; z-index: 2; background: #fff; padding: 8px 12px; border-bottom: 1px solid var(--border); }
+.dashboard-content { width: 100%; }
+.dashboard-nav { padding: 0; }
+.dashboard-nav-item { display: block; padding: 8px 6px; color: #244; text-decoration: none; }
+.dashboard-nav-item.active { background: #e6f0ff; color: #0b6bd6; border-radius: 6px; padding: 8px; }
+.dashboard-main { margin-top: 8px; }
+.dashboard-tabs { display: flex; gap: 6px; padding: 6px 0; border-bottom: 2px solid #e0e7ff; margin-bottom: 6px; }
+.dashboard-tabs .tab { padding: 8px 14px; border: none; background: #1f4e8a; color: #dbeafe; border-radius: 6px; cursor: pointer; }
+.dashboard-tabs .tab.active { background: #0bc5d3; color: #fff; }
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table, .data-table th, .data-table td { border-color: #DAA520; }
+.data-table th, .data-table td { border-bottom: 1px solid #e6e6e6; padding: 8px; text-align: left; }
+.data-table th, .data-table td { border-bottom-color: #DAA520 !important; border-bottom-width: 1px !important; }
+@media (max-width: 900px) {
+  .dashboard-layout { grid-template-columns: 1fr; }
+  .dashboard-left-wrap { border-right: none; border-bottom: 1px solid var(--border); }
+}
